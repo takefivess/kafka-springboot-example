@@ -1,0 +1,75 @@
+# Git 무시 파일
+# IDE 및 빌드 아티팩트 제외
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+*.launch
+.c9/
+
+# IDE - IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+*.ids
+*.orig
+
+# IDE - Visual Studio Code
+.vscode/
+.history/
+
+# IDE - NetBeans
+nbproject/
+.nb-gradle/
+
+# 빌드 디렉토리
+target/
+build/
+out/
+
+# 의존성
+dependency-reduced-pom.xml
+
+# 로그 파일
+logs/
+*.log
+*.gz
+
+# 운영 체제 파일
+.DS_Store
+Thumbs.db
+
+# 임시 파일
+*.swp
+*.swo
+*~
+.#*
+
+# Maven 로컬 저장소 오버라이드
+.m2/
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# JDT-specific (Eclipse Java Development Tools)
+.jdt.core.prefs
+
+# 환경 변수 파일
+.env
+.env.local
+
+# Gradle
+.gradle/
+gradle/
+
+# 커버리지 리포트
+jacoco.exec
+coverage/
